@@ -2,10 +2,10 @@
 
 ## Legend
 
-| Simbol | Meaning P         |
+| Simbol | Meaning           |
 | ------ | ----------------- |
-| \n     | LF P              |
-| \x20   | SPACE P           |
+| \n     | LF                |
+| \x20   | SPACE             |
 | U      | Unknown character |
 
 ## State transition tables
@@ -14,43 +14,43 @@
 
 | State  | \n  |  /  | \*  |  ;  | \x20 |  a  |  l  |  i  |  s  |  m  |  e  |  n  |  u  |  r  |  w  |  c  |  t  |  p  |  o  |  #  |  U  |
 | ------ | :-: | :-: | :-: | :-: | :--: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 0      |  0  |  1  |  P  |  6  |  L   |  7  |  P  |  P  |  P  | 12  |  P  |  P  |  P  | 16  |  P  | 19  |  P  |  P  | 23  | 26  |  P  |
-| 1      |  P  |  P  |  2  |  P  |  P   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
+| 0      |  0  |  1  | 27  |  6  |  28  |  7  | 27  | 27  | 27  | 12  | 27  | 27  | 27  | 16  | 27  | 19  | 27  | 27  | 23  | 26  | 27  |
+| 1      | 27  | 27  |  2  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
 | 2      |  3  |  2  |  2  |  2  |  2   |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |
 | 3      |  3  |  2  |  4  |  2  |  3   |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |
 | 4      |  3  |  5  |  2  |  2  |  2   |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |  2  |
-| **5**  |  0  |  P  |  P  |  P  |  T   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
+| **5**  |  0  | 27  | 27  | 27  |  29  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
 | 6      |  5  |  6  |  6  |  6  |  6   |  6  |  6  |  6  |  6  |  6  |  6  |  6  |  6  |  6  |  6  |  6  |  6  |  6  |  6  |  6  |  6  |
-| 7      |  P  |  P  |  P  |  P  |  P   |  P  |  8  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 8      |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  9  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 9      |  P  |  P  |  P  |  P  |  P   | 10  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 10     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  | 11  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| **11** |  P  |  P  |  P  |  P  |  A   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 12     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  |  P  |  P  | 13  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 13     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  |  P  |  P  |  P  | 14  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 14     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  |  P  |  P  |  P  |  P  | 15  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| **15** |  P  |  P  |  P  |  P  |  M   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 16     |  P  |  P  |  P  |  P  |  P   | 17  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 17     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  | 18  |  P  |  P  |  P  |  P  |  P  |  P  |
-| **18** |  P  |  P  |  P  |  P  |  R   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 19     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  | 20  |  P  |  P  |  P  |  P  |
-| 20     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  | 21  |  P  |  P  |  P  |  P  |  P  |
-| 21     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  | 22  |  P  |  P  |  P  |
-| **22** |  P  |  P  |  P  |  P  |  C   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| 23     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  | 24  |  P  |  P  |  P  |
-| 24     |  P  |  P  |  P  |  P  |  P   |  P  |  P  |  P  |  P  |  P  |  P  | 25  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| **25** |  P  |  P  |  P  |  P  |  E   |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |  P  |
-| **26** |  S  | 26  | 26  | 26  |  G   | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  |
+| 7      | 27  | 27  | 27  | 27  |  27  | 27  |  8  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 8      | 27  | 27  | 27  | 27  |  27  | 27  | 27  |  9  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 9      | 27  | 27  | 27  | 27  |  27  | 10  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 10     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 11  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| **11** | 27  | 27  | 27  | 27  |  30  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 12     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 13  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 13     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 27  | 14  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 14     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 15  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| **15** | 27  | 27  | 27  | 27  |  31  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 16     | 27  | 27  | 27  | 27  |  27  | 17  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 17     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 18  | 27  | 27  | 27  | 27  | 27  | 27  |
+| **18** | 27  | 27  | 27  | 27  |  32  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 19     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 20  | 27  | 27  | 27  | 27  |
+| 20     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 21  | 27  | 27  | 27  | 27  | 27  |
+| 21     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 22  | 27  | 27  | 27  |
+| **22** | 27  | 27  | 27  | 27  |  33  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| 23     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 24  | 27  | 27  | 27  |
+| 24     | 27  | 27  | 27  | 27  |  27  | 27  | 27  | 27  | 27  | 27  | 27  | 25  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| **25** | 27  | 27  | 27  | 27  |  34  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  | 27  |
+| **26** | 36  | 26  | 26  | 26  |  35  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  | 26  |
 
 **Notes:**
 
-- **P**: indicates that the it should now transition to the possible comment transition table
-- **L**: indicates that the it should now transition to the leading spaces transition table
-- **T**: indicates that the it should now transition to the trailing spaces transition table
-- **A**: indicates that the it should now transition to the alias transition table
-- **M**: indicates that the it should now transition to the menu transition table
-- **R**: indicates that the it should now transition to the raw transition table
-- **C**: indicates that the it should now transition to the ctcp transition table
-- **E**: indicates that the it should now transition to the events transition table
-- **G**: indicates that the it should now transition to the group transition table
-- **S**: indicates that a group was terminated but no state was provided
+- **27**: indicates that the it should now transition to the possible comment transition table
+- **28**: indicates that the it should now transition to the leading spaces transition table
+- **29**: indicates that the it should now transition to the trailing spaces transition table
+- **30**: indicates that the it should now transition to the alias transition table
+- **31**: indicates that the it should now transition to the menu transition table
+- **32**: indicates that the it should now transition to the raw transition table
+- **33**: indicates that the it should now transition to the ctcp transition table
+- **34**: indicates that the it should now transition to the events transition table
+- **35**: indicates that the it should now transition to the group transition table
+- **36**: indicates that a group was terminated but no state was provided
